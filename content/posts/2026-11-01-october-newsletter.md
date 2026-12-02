@@ -7,9 +7,8 @@ abstract: '<p>Lots of good news this month: meet with Chameleon at SC and hear a
 authors: []
 categories:
 - Chameleon Changelog
-- Featured
 date: '2026-11-01'
-featured: true
+featured: false
 hide_image: true
 image: 'https://chameleoncloud.org/media/filer_public/3e/a5/3ea5c5e0-7937-4511-b064-8548a8e6751b/falco-negenman-3ip7w74bupc-unsplash.jpg'
 related_posts:
