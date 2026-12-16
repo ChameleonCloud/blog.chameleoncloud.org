@@ -11,7 +11,7 @@ date: '2026-12-14'
 featured: true
 forum_link: https://forum.chameleoncloud.org/t/discussion-designing-an-experiment-on-chameleon-with-ai-agents/323
 hide_image: false
-image: https://blog.chameleoncloud.org/img/designing-an-experiment-with-ai-agents.png
+image: 'https://chameleoncloud.org/media/filer_public/fd/a4/fda43b38-cfc0-4216-b070-276d80590578/designing-an-experiment-with-ai-agents.png'
 related_posts:
 - slug: one-place-to-plan-an-experiment-bare-metal-vms-and-availability
   title: "One Place to Plan an Experiment: Bare Metal, VMs, and Availability"
